@@ -1,0 +1,32 @@
+DisplayName,Description
+All Staff,Everyone at Hiam Pay
+SG-Executive,Executive department
+SG-Engineering,Engineering department
+SG-IT-Security,IT & Security department
+SG-Data,Data & Analytics department
+SG-Product,Product department
+SG-Design,Design department
+SG-Risk-Compliance,Risk & Compliance department
+SG-Finance,Finance department
+SG-Legal,Legal department
+SG-Sales,Sales department
+SG-Marketing,Marketing department
+SG-Support,Customer Support department
+SG-People,People department
+SG-Workplace,Workplace department
+APP-Salesforce-Users,Salesforce CRM access
+APP-HubSpot-Users,HubSpot marketing automation
+APP-Zendesk-Agents,Zendesk agent seats
+APP-Jira-Users,Jira Software
+APP-GitHub-Engineering,GitHub org members (Engineering)
+APP-AWS-Dev,AWS dev account access
+APP-AWS-Prod-ReadOnly,AWS production read-only
+APP-AWS-Prod-Admin,AWS production administrator
+APP-NetSuite-Users,NetSuite ERP
+APP-NetSuite-Approvers,NetSuite payment approvers
+APP-Snowflake-Analysts,Snowflake analyst role
+APP-Workday-HR,Workday HR admin
+APP-Figma-Editors,Figma editor seats
+Contractors,contractors
+finance team,
+Old-Jira-Admins,do not use
