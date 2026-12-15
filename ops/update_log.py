@@ -19,9 +19,20 @@ SKIP = TYPES | {"ticket", "P1", "P2", "P3", "P4"}
 def load():
     if len(sys.argv) > 2 and sys.argv[1] == "--from-json":
         return json.loads(Path(sys.argv[2]).read_text())
-    out = subprocess.check_output(["gh", "issue", "list", "--state", "all", "--label", "ticket", "--limit", "500",
-                                   "--json", "number,title,state,labels,createdAt,closedAt,url"], cwd=ROOT)
-    return json.loads(out)
+    # REST only: GraphQL (gh issue list) isn't available from Claude sessions.
+    remote = subprocess.check_output(["git", "remote", "get-url", "origin"], cwd=ROOT, text=True).strip()
+    repo = re.sub(r"(\.git)?$", "", remote.split("github.com/")[-1])
+    issues, page = [], 1
+    while True:
+        out = subprocess.check_output(["gh", "api", f"repos/{repo}/issues?state=all&labels=ticket&per_page=100&page={page}"], cwd=ROOT)
+        batch = json.loads(out)
+        if not batch:
+            break
+        issues += [dict(number=i["number"], title=i["title"], state=i["state"].upper(), labels=i["labels"],
+                        createdAt=i["created_at"], closedAt=i["closed_at"], url=i["html_url"])
+                   for i in batch if "pull_request" not in i]
+        page += 1
+    return issues
 
 
 def et_date(ts):

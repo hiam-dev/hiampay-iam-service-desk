@@ -37,10 +37,11 @@ Joiner/mover/leaver lifecycle · RBAC and group-based access · Conditional Acce
 ## Ticket log
 
 <!-- TICKET-LOG:START -->
-**0 resolved · 0 open · 0 write-ups** · updated Dec 09, 2026
+**0 resolved · 1 open · 0 write-ups** · updated Dec 15, 2026
 
 | # | Type | Pri | Ticket | Skills | Opened | Status | Write-up |
 |---|---|---|---|---|---|---|---|
+| [#1](https://github.com/hicloud1906/hiampay-iam-service-desk/issues/1) | PRJ | P3 | Day 1: stand up the Hiam Pay directory from the MSP handoff | `automation` `hygiene` | Dec 15 | 🟡 open |  |
 <!-- TICKET-LOG:END -->
 
 ## Repo map

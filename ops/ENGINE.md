@@ -18,8 +18,19 @@ These are the instructions an automated Claude run follows once a night (about 1
 
 ## 1. Load context
 
+**GitHub access is REST only.** GraphQL isn't available in these sessions, so `gh issue …` commands fail. Use `gh api` with `R=hicloud1906/hiampay-iam-service-desk`:
+
+| Need | Command |
+|---|---|
+| List tickets | `gh api "repos/$R/issues?state=all&labels=ticket&per_page=100"` (skip items that have `pull_request`) |
+| Read comments | `gh api "repos/$R/issues/<n>/comments?per_page=100"`; the author is `.user.login` |
+| Post a comment | `gh api repos/$R/issues/<n>/comments --input comment.json`, where comment.json is `{"body": "..."}` |
+| Open a ticket | `gh api repos/$R/issues --input issue.json`, where issue.json is `{"title","body","labels":[...]}` |
+| Labels | `gh label create <name> --color <hex> --force -R $R` |
+
+Build JSON bodies with Python (`json.dumps`) so quotes and newlines survive.
+
 ```bash
-gh issue list --state all --limit 200 --json number,title,state,labels,createdAt,closedAt,author
 git log --oneline -40
 ```
 
