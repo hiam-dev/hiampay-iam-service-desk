@@ -6,6 +6,8 @@ The menu the ticket engine draws from. Each archetype is a pattern, not a script
 
 ## Lifecycle (JML)
 
+These mostly arrive as **lifecycle tickets**, raised by real HR changes from `ops/workforce.py` (see [`hr/workforce-plan.md`](../hr/workforce-plan.md)). In the nightly scenario slot they only appear as **discoveries**: something HR already says that never reached IT.
+
 | ID | Archetype | Typical requester | Skills |
 |---|---|---|---|
 | JML-01 | New hire, normal notice | People Ops | Create user to standard, birthright and role access |
@@ -15,9 +17,13 @@ The menu the ticket engine draws from. Each archetype is a pattern, not a script
 | JML-05 | Voluntary leaver (scheduled last day) | People Ops | Disable, revoke sessions, remove access, delete-after plan |
 | JML-06 | Involuntary leaver (urgent, during meeting) | Head of People | P1 sequencing: privileged first, sessions, devices handoff |
 | JML-07 | Contractor end date reached / extension | Sponsor | Sponsor approval + HR update; expiry handling |
-| JML-08 | Intern conversion to full-time | Manager | Mover + employeeType change |
+| JML-08 | Intern conversion to full-time, or contractor converting to employee (new employee ID) | Manager / People Ops | Mover + employeeType change; one person, one account |
 | JML-09 | Leave of absence start / return | People Ops | Policy on LOA, privileged removal |
 | JML-10 | Rehire of a former employee | People Ops | Restore vs. new account, old access must **not** come back |
+| JML-11 | Manager change after a manager leaves (interim, then the backfill) | HRBP | Manager attribute, access-review reviewers, approval chains |
+| JML-12 | Offer withdrawn before the start date | People Ops | Disable a pre-created account, keep it out of groups |
+| JML-13 | Re-org: a new department | Director of IT & Security / Head of People | Dynamic group rules, matrix update, bulk movers (PRJ) |
+| JML-14 | New hire nobody told IT about | Hiring manager | Day-1 incident, root cause, process fix |
 
 ## Access requests
 
@@ -71,6 +77,7 @@ The menu the ticket engine draws from. Each archetype is a pattern, not a script
 | GOV-05 | Stale / inactive account sweep | signInActivity, policy-based disable |
 | GOV-06 | Shared or generic account retirement | Owner, migration plan, comms |
 | GOV-07 | Duplicate account merge | Reconcile access, retire duplicate |
+| GOV-08 | Owner or approver left the company | Reassign group owners, PIM approvers, access-review reviewers |
 
 ## Hybrid identity (project arc)
 

@@ -42,7 +42,7 @@ The MSP handed over a directory export (`directory/seed/`). **It is not clean.**
 | **Carmen Ruiz** | Executive Assistant to the CEO | Requests "on behalf of Marisol" |
 | **Marisol Vance** | CEO | Rarely. If a ticket claims to be from her, verify it. |
 
-Full roster: `hr/employees.csv`.
+People change jobs and leave here, like anywhere else. This table shows who held each role when you started. The current holder of every role, or the interim if it's vacant, is in [`hr/org-chart.md`](../hr/org-chart.md). Full roster: `hr/employees.csv`.
 
 ## IT & identity landscape
 
