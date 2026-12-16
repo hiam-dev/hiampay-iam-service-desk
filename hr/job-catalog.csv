@@ -1,0 +1,125 @@
+job_title,department,job_family,level,track,next_title,reports_to,hire_weight
+Chief Executive Officer & Co-founder,Executive,Executive,9,Exec,,,0
+Chief Technology Officer & Co-founder,Executive,Executive,9,Exec,,Chief Executive Officer & Co-founder,0
+Chief Financial Officer,Executive,Executive,9,Exec,,Chief Executive Officer & Co-founder,0
+Chief Operating Officer,Executive,Executive,9,Exec,,Chief Executive Officer & Co-founder,0
+General Counsel,Executive,Executive,9,Exec,,Chief Executive Officer & Co-founder,0
+Executive Assistant to the CEO,Executive,Executive Support,3,IC,,Chief Executive Officer & Co-founder,0
+Director of IT & Security,IT & Security,IT Management,7,Head,,Chief Technology Officer & Co-founder,0
+IT Support Specialist,IT & Security,IT Support,2,IC,Senior IT Support Specialist,Director of IT & Security,2
+Senior IT Support Specialist,IT & Security,IT Support,3,IC,,Director of IT & Security,0
+Identity & Access Management Analyst,IT & Security,Identity,3,IC,Identity & Access Management Engineer,Director of IT & Security,0
+Identity & Access Management Engineer,IT & Security,Identity,4,IC,,Director of IT & Security,0
+Security Engineer,IT & Security,Security Engineering,3,IC,Senior Security Engineer,Director of IT & Security,1
+Senior Security Engineer,IT & Security,Security Engineering,4,IC,,Director of IT & Security,0
+Security Consultant (Contractor - Tarnwick Security),IT & Security,Security Engineering,3,Contractor,,Director of IT & Security,0
+VP of Engineering,Engineering,Eng Management,8,Head,,Chief Technology Officer & Co-founder,0
+"Engineering Manager, Payments API",Engineering,Eng Management,6,Manager,,VP of Engineering,0
+"Engineering Manager, Platform & SRE",Engineering,Eng Management,6,Manager,,VP of Engineering,0
+"Engineering Manager, Risk Engine",Engineering,Eng Management,6,Manager,,VP of Engineering,0
+Software Engineering Intern,Engineering,Software Engineering,0,Intern,,"Engineering Manager, Payments API;Engineering Manager, Risk Engine",0
+Software Engineer,Engineering,Software Engineering,1,IC,Software Engineer II,"Engineering Manager, Payments API;Engineering Manager, Risk Engine",5
+Software Engineer II,Engineering,Software Engineering,2,IC,Senior Software Engineer,"Engineering Manager, Payments API;Engineering Manager, Risk Engine",3
+Senior Software Engineer,Engineering,Software Engineering,3,IC,Staff Software Engineer,"Engineering Manager, Payments API;Engineering Manager, Risk Engine",3
+Staff Software Engineer,Engineering,Software Engineering,4,IC,,"Engineering Manager, Payments API;Engineering Manager, Risk Engine",0
+QA Engineer,Engineering,Software Engineering,2,IC,Senior QA Engineer,"Engineering Manager, Payments API",1
+Senior QA Engineer,Engineering,Software Engineering,3,IC,,"Engineering Manager, Payments API",0
+Machine Learning Engineer,Engineering,Software Engineering,2,IC,Senior Machine Learning Engineer,"Engineering Manager, Risk Engine",1
+Senior Machine Learning Engineer,Engineering,Software Engineering,3,IC,,"Engineering Manager, Risk Engine",0
+Site Reliability Engineer,Engineering,SRE & Platform,2,IC,Senior Site Reliability Engineer,"Engineering Manager, Platform & SRE",1
+Senior Site Reliability Engineer,Engineering,SRE & Platform,3,IC,Staff Site Reliability Engineer,"Engineering Manager, Platform & SRE",1
+Staff Site Reliability Engineer,Engineering,SRE & Platform,4,IC,,"Engineering Manager, Platform & SRE",0
+Platform Engineer,Engineering,SRE & Platform,2,IC,Senior Platform Engineer,"Engineering Manager, Platform & SRE",1
+Senior Platform Engineer,Engineering,SRE & Platform,3,IC,,"Engineering Manager, Platform & SRE",0
+Frontend Engineer (Contractor - Fernlow Staffing),Engineering,Software Engineering,2,Contractor,,"Engineering Manager, Payments API",1
+Head of Data,Data & Analytics,Data Management,7,Head,,Chief Technology Officer & Co-founder,0
+Data Engineer,Data & Analytics,Data Engineering,2,IC,Senior Data Engineer,Head of Data,2
+Senior Data Engineer,Data & Analytics,Data Engineering,3,IC,Staff Data Engineer,Head of Data,1
+Staff Data Engineer,Data & Analytics,Data Engineering,4,IC,,Head of Data,0
+Analytics Engineer,Data & Analytics,Data Engineering,2,IC,Senior Analytics Engineer,Head of Data,1
+Senior Analytics Engineer,Data & Analytics,Data Engineering,3,IC,,Head of Data,0
+Data Analyst,Data & Analytics,Data Analysis,2,IC,Senior Data Analyst,Head of Data,2
+Senior Data Analyst,Data & Analytics,Data Analysis,3,IC,,Head of Data,0
+Data Analytics Intern,Data & Analytics,Data Analysis,0,Intern,,Head of Data,0
+Data Engineer (Contractor - Fernlow Staffing),Data & Analytics,Data Engineering,2,Contractor,,Head of Data,0
+Data Annotation Specialist (Contractor - Fernlow Staffing),Data & Analytics,Data Analysis,1,Contractor,,Head of Data,1
+Head of Product,Product,Product Management,7,Head,,Chief Executive Officer & Co-founder,0
+Associate Product Manager,Product,Product Management,1,IC,Product Manager,Head of Product,1
+Product Manager,Product,Product Management,2,IC,Senior Product Manager,Head of Product,2
+Senior Product Manager,Product,Product Management,3,IC,Group Product Manager,Head of Product,1
+Group Product Manager,Product,Product Management,4,IC,,Head of Product,0
+Technical Product Manager,Product,Product Management,2,IC,Senior Technical Product Manager,Head of Product,1
+Senior Technical Product Manager,Product,Product Management,3,IC,,Head of Product,0
+Design Lead,Design,Design Management,5,Head,,Head of Product,0
+Product Designer,Design,Product Design,2,IC,Senior Product Designer,Design Lead,2
+Senior Product Designer,Design,Product Design,3,IC,Staff Product Designer,Design Lead,0
+Staff Product Designer,Design,Product Design,4,IC,,Design Lead,0
+UX Researcher,Design,Product Design,2,IC,Senior UX Researcher,Design Lead,1
+Senior UX Researcher,Design,Product Design,3,IC,,Design Lead,0
+Product Design Intern,Design,Product Design,0,Intern,,Design Lead,0
+Chief Compliance Officer,Risk & Compliance,Compliance Management,8,Head,,General Counsel,0
+BSA/AML Officer,Risk & Compliance,Compliance Management,5,Manager,,Chief Compliance Officer,0
+KYC Analyst,Risk & Compliance,Compliance,1,IC,Compliance Analyst,BSA/AML Officer,2
+Compliance Analyst,Risk & Compliance,Compliance,2,IC,Senior Compliance Analyst,Chief Compliance Officer,2
+Senior Compliance Analyst,Risk & Compliance,Compliance,3,IC,,Chief Compliance Officer,0
+GRC Analyst,Risk & Compliance,GRC,2,IC,Senior GRC Analyst,Chief Compliance Officer,1
+Senior GRC Analyst,Risk & Compliance,GRC,3,IC,,Chief Compliance Officer,0
+Fraud Risk Analyst,Risk & Compliance,Fraud Analysis,2,IC,Senior Fraud Risk Analyst,BSA/AML Officer,2
+Senior Fraud Risk Analyst,Risk & Compliance,Fraud Analysis,3,IC,,BSA/AML Officer,0
+Controller,Finance,Accounting Management,6,Manager,,Chief Financial Officer,0
+Staff Accountant,Finance,Accounting,2,IC,Senior Accountant,Controller,1
+Senior Accountant,Finance,Accounting,3,IC,Accounting Manager,Controller,0
+Accounting Manager,Finance,Accounting,4,IC,,Controller,0
+Accounts Payable Specialist,Finance,Accounts Payable,2,IC,Senior Accounts Payable Specialist,Controller,1
+Senior Accounts Payable Specialist,Finance,Accounts Payable,3,IC,,Controller,0
+Accounts Receivable Specialist,Finance,Accounts Receivable,2,IC,Senior Accounts Receivable Specialist,Controller,0
+Senior Accounts Receivable Specialist,Finance,Accounts Receivable,3,IC,,Controller,0
+FP&A Analyst,Finance,FP&A,2,IC,Senior FP&A Analyst,Chief Financial Officer,1
+Senior FP&A Analyst,Finance,FP&A,3,IC,,Chief Financial Officer,0
+Treasury Analyst,Finance,Treasury,2,IC,Senior Treasury Analyst,Chief Financial Officer,0
+Senior Treasury Analyst,Finance,Treasury,3,IC,,Chief Financial Officer,0
+Finance Intern,Finance,Accounting,0,Intern,,Controller,0
+Corporate Counsel,Legal,Legal,4,IC,Senior Corporate Counsel,General Counsel,1
+Senior Corporate Counsel,Legal,Legal,5,IC,,General Counsel,0
+Paralegal,Legal,Legal,2,IC,Senior Paralegal,General Counsel,0
+Senior Paralegal,Legal,Legal,3,IC,,General Counsel,0
+VP of Sales,Sales,Sales Management,8,Head,,Chief Executive Officer & Co-founder,0
+Sales Operations Manager,Sales,Sales Operations,5,Manager,,VP of Sales,0
+Sales Operations Analyst,Sales,Sales Operations,2,IC,Senior Sales Operations Analyst,Sales Operations Manager,1
+Senior Sales Operations Analyst,Sales,Sales Operations,3,IC,,Sales Operations Manager,0
+Sales Development Representative,Sales,Sales,1,IC,Account Executive,Sales Operations Manager,3
+Account Executive,Sales,Sales,2,IC,Senior Account Executive,VP of Sales,3
+Senior Account Executive,Sales,Sales,3,IC,,VP of Sales,1
+Partnerships Manager,Sales,Sales,3,IC,,VP of Sales,0
+Solutions Engineer,Sales,Sales,2,IC,Senior Solutions Engineer,VP of Sales,1
+Senior Solutions Engineer,Sales,Sales,3,IC,,VP of Sales,0
+Head of Marketing,Marketing,Marketing Management,7,Head,,Chief Executive Officer & Co-founder,0
+Marketing Coordinator,Marketing,Marketing,1,IC,Marketing Specialist,Head of Marketing,1
+Marketing Specialist,Marketing,Marketing,2,IC,,Head of Marketing,0
+Content Marketing Manager,Marketing,Marketing,3,IC,Senior Content Marketing Manager,Head of Marketing,1
+Senior Content Marketing Manager,Marketing,Marketing,4,IC,,Head of Marketing,0
+Growth Marketing Manager,Marketing,Marketing,3,IC,Senior Growth Marketing Manager,Head of Marketing,1
+Senior Growth Marketing Manager,Marketing,Marketing,4,IC,,Head of Marketing,0
+Product Marketing Manager,Marketing,Marketing,3,IC,Senior Product Marketing Manager,Head of Marketing,1
+Senior Product Marketing Manager,Marketing,Marketing,4,IC,,Head of Marketing,0
+Brand Designer,Marketing,Marketing,2,IC,Senior Brand Designer,Head of Marketing,0
+Senior Brand Designer,Marketing,Marketing,3,IC,,Head of Marketing,0
+Content Writer (Contractor),Marketing,Marketing,2,Contractor,,Head of Marketing,1
+Director of Customer Support,Customer Support,Support Management,7,Head,,Chief Operating Officer,0
+Support Team Lead,Customer Support,Support Management,4,Manager,,Director of Customer Support,0
+Support Specialist,Customer Support,Support,1,IC,Support Specialist II,Support Team Lead,5
+Support Specialist II,Customer Support,Support,2,IC,Senior Support Specialist,Support Team Lead,1
+Senior Support Specialist,Customer Support,Support,3,IC,,Support Team Lead,0
+Support Specialist (Contractor - Fernlow Staffing),Customer Support,Support,1,Contractor,,Director of Customer Support,1
+Head of People,People,People Management,7,Head,,Chief Operating Officer,0
+HR Business Partner,People,People,3,IC,Senior HR Business Partner,Head of People,1
+Senior HR Business Partner,People,People,4,IC,,Head of People,0
+Technical Recruiter,People,People,2,IC,Senior Technical Recruiter,Head of People,1
+Senior Technical Recruiter,People,People,3,IC,,Head of People,0
+Recruiter,People,People,2,IC,Senior Recruiter,Head of People,1
+Senior Recruiter,People,People,3,IC,,Head of People,0
+People Operations Coordinator,People,People,1,IC,People Operations Specialist,Head of People,1
+People Operations Specialist,People,People,2,IC,,Head of People,0
+Office Manager,Workplace,Workplace,3,IC,,Chief Operating Officer,0
+Workplace Coordinator,Workplace,Workplace,1,IC,Senior Workplace Coordinator,Chief Operating Officer,1
+Senior Workplace Coordinator,Workplace,Workplace,2,IC,,Chief Operating Officer,0

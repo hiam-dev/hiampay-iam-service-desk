@@ -1,0 +1,15 @@
+event_id,recorded_on,effective_on,event_type,employee_ids,summary
+EV-0001,2026-06-01,2026-06-01,start,HP10043,"Arjun Mehta started as Data Engineer (Contractor - Fernlow Staffing), 6-month contract"
+EV-0002,2026-07-06,2026-07-06,start,HP10115,Hector Patel started as Content Writer (Contractor)
+EV-0003,2026-08-03,2026-08-03,start,HP10113,Lars Osborne started as Frontend Engineer (Contractor - Fernlow Staffing)
+EV-0004,2026-09-08,2026-09-08,start,HP10036,Noor Singh started as Software Engineering Intern (ends 2026-12-23)
+EV-0005,2026-09-14,2026-09-14,start,HP10114,Rafael Kovacs started as Data Annotation Specialist (Contractor - Fernlow Staffing)
+EV-0006,2026-10-01,2026-10-01,start,HP10112,Hugo Takahashi started as Security Consultant (Contractor - Tarnwick Security)
+EV-0007,2026-10-31,2026-10-31,termination_effective,HP10084,"Monica Haddad left (voluntary, last day 2026-10-31)"
+EV-0008,2026-11-02,2026-11-02,start,HP10116,Vivian Mendez started as Support Specialist (Contractor - Fernlow Staffing)
+EV-0009,2026-11-02,2026-11-02,leave_start,HP10091,"Grace Liu started parental leave, back 2027-02-08"
+EV-0010,2026-11-16,2026-11-16,transfer,HP10085,Tasha Greene moved from Customer Support (Support Specialist II) to Sales (Sales Operations Analyst)
+EV-0011,2026-11-21,2026-11-21,termination,HP10015,Kyle Brennan (Senior Site Reliability Engineer) terminated (involuntary)
+EV-0012,2026-12-01,2026-12-21,hire,HP10035,"Offer accepted: Owen Fitzgerald, Software Engineer (Engineering), starts 2026-12-21"
+EV-0013,2026-12-03,2027-01-04,hire,HP10061,"Offer accepted: Sofia Romero, Compliance Analyst (Risk & Compliance), starts 2027-01-04"
+EV-0014,2026-12-07,2026-12-07,start,HP10009,Hardell Imbert started as Identity & Access Management Analyst
