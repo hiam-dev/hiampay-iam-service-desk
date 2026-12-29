@@ -43,22 +43,22 @@ Joiner/mover/leaver lifecycle · RBAC and group-based access · Conditional Acce
 A snapshot of the company, refreshed every morning by the workforce engine.
 
 <!-- PULSE:START -->
-**111 active · 1 on leave · 2 starting soon · 6 open roles** · as of Dec 15, 2026
+**110 active · 1 on leave · 2 starting soon · 8 open roles** · as of Dec 29, 2026
 
 | | This month | Since the desk opened (Dec 7, 2026) |
 |---|---|---|
-| Joiners (first days) | 1 | 1 |
-| Movers (promotions, transfers, conversions) | 0 | 0 |
-| Leavers | 0 | 0 |
+| Joiners (first days) | 2 | 2 |
+| Movers (promotions, transfers, conversions) | 1 | 1 |
+| Leavers | 1 | 1 |
 
 Latest HR changes:
 
-- Dec 07: Hardell Imbert started as Identity & Access Management Analyst
-- Dec 03: Offer accepted: Sofia Romero, Compliance Analyst (Risk & Compliance), starts 2027-01-04
-- Dec 01: Offer accepted: Owen Fitzgerald, Software Engineer (Engineering), starts 2026-12-21
-- Nov 21: Kyle Brennan (Senior Site Reliability Engineer) terminated (involuntary)
-- Nov 16: Tasha Greene moved from Customer Support (Support Specialist II) to Sales (Sales Operations Analyst)
-- Nov 02: Grace Liu started parental leave, back 2027-02-08
+- Dec 28: Contract extension - Hugo Takahashi to 2027-03-31
+- Dec 24: Noor Singh left (internship end, last day 2026-12-23)
+- Dec 21: Offer accepted: Yuki Hargrove, Support Specialist (Customer Support), starts 2027-01-19
+- Dec 21: Owen Fitzgerald started as Software Engineer
+- Dec 17: Zainab Pacheco moved from Engineering (QA Engineer) to Product (Technical Product Manager)
+- Dec 16: Arjun Mehta left (contract end, last day 2026-11-30)
 
 Full feed: [`hr/events.csv`](hr/events.csv) · org chart: [`hr/org-chart.md`](hr/org-chart.md) · rules: [`hr/workforce-plan.md`](hr/workforce-plan.md)
 <!-- PULSE:END -->
