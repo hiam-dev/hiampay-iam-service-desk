@@ -3,7 +3,7 @@
   "salt_sealed": "ImQ0N2VhOTkyY2EzNDQwN2M4ZmNmZDU3ZDM3MjBjNjRjIg==",
   "last_run": "2026-12-21",
   "seq": {
-    "event": 17,
+    "event": 18,
     "notice": 6,
     "req": 9
   },
@@ -42,18 +42,6 @@
       "department": "Engineering",
       "job_title": "Senior Software Engineer",
       "manager_id": "HP10012",
-      "worker_type": "Employee",
-      "reason": "Growth",
-      "backfill_for": null,
-      "reports_waiting": [],
-      "interim": null
-    },
-    {
-      "req": "R-0004",
-      "opened": "2026-12-01",
-      "department": "Customer Support",
-      "job_title": "Support Specialist",
-      "manager_id": "HP10093",
       "worker_type": "Employee",
       "reason": "Growth",
       "backfill_for": null,
