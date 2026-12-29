@@ -66,10 +66,13 @@ Full feed: [`hr/events.csv`](hr/events.csv) · org chart: [`hr/org-chart.md`](hr
 ## Ticket log
 
 <!-- TICKET-LOG:START -->
-**0 resolved · 1 open · 0 write-ups** · updated Dec 15, 2026
+**0 resolved · 4 open · 0 write-ups** · updated Dec 29, 2026
 
 | # | Type | Pri | Ticket | Skills | Opened | Status | Write-up |
 |---|---|---|---|---|---|---|---|
+| [#5](https://github.com/hiam-dev/hiampay-iam-service-desk/issues/5) | AUD | P3 | SOC 2 dry run: show me leavers since October 1 | `leaver` `audit-evidence` `sc-300` | Dec 29 | 🟡 open |  |
+| [#4](https://github.com/hiam-dev/hiampay-iam-service-desk/issues/4) | REQ | P3 | Internship ended - Noor Singh (Risk Engine) | `leaver` `sc-300` `lifecycle` | Dec 29 | 🟡 open |  |
+| [#3](https://github.com/hiam-dev/hiampay-iam-service-desk/issues/3) | REQ | P2 | New hire can't sign in - Owen Fitzgerald (Payments API) | `joiner` `sc-300` `lifecycle` | Dec 29 | 🟡 open |  |
 | [#1](https://github.com/hiam-dev/hiampay-iam-service-desk/issues/1) | PRJ | P3 | Day 1: stand up the Hiam Pay directory from the MSP handoff | `automation` `hygiene` | Dec 15 | 🟡 open |  |
 <!-- TICKET-LOG:END -->
 
