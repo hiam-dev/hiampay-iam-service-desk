@@ -6,7 +6,7 @@ The menu the ticket engine draws from. Each archetype is a pattern, not a script
 
 ## Lifecycle (JML)
 
-These mostly arrive as **lifecycle tickets**, raised by real HR changes from `ops/workforce.py` (see [`hr/workforce-plan.md`](../hr/workforce-plan.md)). In the nightly scenario slot they only appear as **discoveries**: something HR already says that never reached IT.
+These mostly arrive as **lifecycle tickets**, raised by real HR changes from `ops/workforce.py` (see [`hr/workforce-plan.md`](../hr/workforce-plan.md)). In the daily scenario slot they only appear as **discoveries**: something HR already says that never reached IT.
 
 | ID | Archetype | Typical requester | Skills |
 |---|---|---|---|

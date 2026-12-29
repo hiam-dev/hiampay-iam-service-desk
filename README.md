@@ -1,6 +1,6 @@
 # IAM Service Desk: Hiam Pay
 
-**I run identity and access management for a simulated, growing fintech of about 115 people.** The company runs on its own: people are hired, promoted, transferred, go on leave, resign, and get let go, and the HR record changes first. Every night, new tickets land in this repo's Issues: a new hire, a leaver the last IT provider missed, a lost MFA device, an auditor's evidence request, an "urgent" request that doesn't add up. I work each ticket in a real Microsoft Entra ID P2 tenant (plus Active Directory and AWS IAM Identity Center), then close it with evidence and a write-up.
+**I run identity and access management for a simulated, growing fintech of about 115 people.** The company runs on its own: people are hired, promoted, transferred, go on leave, resign, and get let go, and the HR record changes first. Every morning, new tickets land in this repo's Issues: a new hire, a leaver the last IT provider missed, a lost MFA device, an auditor's evidence request, an "urgent" request that doesn't add up. I work each ticket in a real Microsoft Entra ID P2 tenant (plus Active Directory and AWS IAM Identity Center), then close it with evidence and a write-up.
 
 The closed tickets below are the portfolio.
 
@@ -10,10 +10,10 @@ The closed tickets below are the portfolio.
 
 | Real | Simulated |
 |---|---|
-| Entra ID P2 tenant: users, groups, Conditional Access, PIM, access reviews, entitlement management, Identity Protection | The company, its people, and its HR system (`hr/employees.csv`), which moves on its own every night ([`ops/workforce.py`](ops/workforce.py)) |
+| Entra ID P2 tenant: users, groups, Conditional Access, PIM, access reviews, entitlement management, Identity Protection | The company, its people, and its HR system (`hr/employees.csv`), which moves on its own every day ([`ops/workforce.py`](ops/workforce.py)) |
 | AD DS domain `ad.hiam.dev` on a Proxmox-hosted Windows Server 2025 DC (homelab), synced to Entra with Cloud Sync | Requesters, approvers, and their replies |
 | AWS IAM Identity Center and a Salesforce Developer Edition org for real SAML SSO + SCIM provisioning | SaaS apps without a free tier (NetSuite, Workday, …): access is modeled as group membership |
-| Microsoft Graph PowerShell automation in [`directory/scripts`](directory/scripts) | Tickets, generated nightly by an AI scenario engine following public rules in [`ops/ENGINE.md`](ops/ENGINE.md) |
+| Microsoft Graph PowerShell automation in [`directory/scripts`](directory/scripts) | Tickets, generated daily by an AI scenario engine following public rules in [`ops/ENGINE.md`](ops/ENGINE.md) |
 
 ## How it works
 
@@ -21,7 +21,7 @@ The closed tickets below are the portfolio.
 workforce engine ──► Workday (hr/employees.csv) ──► lifecycle tickets ─┐
  (hires, leavers,         HRIS: commits             (most changes)     │
   promotions, …)                │                                      ▼
-                                └─ ~1 in 10 never reach IT    GitHub Issues ◄── nightly scenario ticket
+                                └─ ~1 in 10 never reach IT    GitHub Issues ◄── daily scenario ticket
                                    (reconciliation finds them)        │
                                                                       ▼
      requesters reply in character ──► I work it in Entra / AD / AWS ──► evidence + write-up
@@ -40,7 +40,7 @@ Joiner/mover/leaver lifecycle · RBAC and group-based access · Conditional Acce
 
 ## Company pulse
 
-A snapshot of the company, refreshed every night by the workforce engine.
+A snapshot of the company, refreshed every morning by the workforce engine.
 
 <!-- PULSE:START -->
 **111 active · 1 on leave · 2 starting soon · 6 open roles** · as of Dec 15, 2026

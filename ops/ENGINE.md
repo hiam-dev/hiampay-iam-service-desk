@@ -1,8 +1,8 @@
-# Ticket Engine: Nightly Run Rules
+# Ticket Engine: Daily Run Rules
 
-These are the instructions an automated Claude run follows once a night (about 12:10 AM ET) to keep the Hiam Pay service desk moving. They're public on purpose: they show how the simulation works.
+These are the instructions an automated Claude run follows once a day (about 7:45 AM ET, so the queue is ready for an 8 AM start) to keep the Hiam Pay service desk moving. They're public on purpose: they show how the simulation works.
 
-Each night has two halves. First the **company** moves: `ops/workforce.py` applies the day's HR changes (hires, resignations, firings, promotions, transfers, leave, contractors, interns) following [`hr/workforce-plan.md`](../hr/workforce-plan.md), and says which of them reach IT tonight. Then the **desk** moves: personas reply, closed tickets get reviewed, lifecycle tickets go out, and one scenario ticket is opened.
+Each run has two halves. First the **company** moves: `ops/workforce.py` applies the day's HR changes (hires, resignations, firings, promotions, transfers, leave, contractors, interns) following [`hr/workforce-plan.md`](../hr/workforce-plan.md), and says which of them reach IT that day. Then the **desk** moves: personas reply, closed tickets get reviewed, lifecycle tickets go out, and one scenario ticket is opened.
 
 **Business date** = today's date in `America/New_York`. Every date in a ticket is in ET.
 
@@ -48,8 +48,8 @@ python3 ops/workforce.py run --commit
 python3 ops/workforce.py due > /tmp/due.json
 ```
 
-- `run` advances HR to the business date, catching up any nights that were missed. It makes one `HRIS: …` commit per change, then a `workforce: <date> run` commit with the pulse and org chart. It prints the changes and a `validation` list. If validation isn't empty, stop: change nothing else and report it in the final message.
-- `due` lists the lifecycle tickets to open tonight (`open_tonight`), after the weekly cap. `deferred` items wait for a later night. Silent changes never appear here. That's the point.
+- `run` advances HR to the business date, catching up any days that were missed. It makes one `HRIS: …` commit per change, then a `workforce: <date> run` commit with the pulse and org chart. It prints the changes and a `validation` list. If validation isn't empty, stop: change nothing else and report it in the final message.
+- `due` lists the lifecycle tickets to open today (`open_tonight`), after the weekly cap. `deferred` items wait for a later day. Silent changes never appear here. That's the point.
 
 ## 3. Answer questions in character (open tickets)
 
@@ -89,7 +89,7 @@ For each item in `open_tonight`, in order:
 6. Lifecycle tickets never get a curveball modifier from the catalog. Real life already supplies them.
 7. After opening each one: `python3 ops/workforce.py mark <id> --issue <n>`, then add it to `desk-state.json` → `tickets` with `"lifecycle": "<id>"`, `"effort_min"` and `"cap_exempt"` from the item (§11). The weekly cap reads these.
 
-**Holidays (Dec 25, Jan 1):** open P1 items only. Others stay unmarked and come back the next night.
+**Holidays (Dec 25, Jan 1):** open P1 items only. Others stay unmarked and come back the next day.
 
 ## 7. Decide whether to open the scenario ticket
 
@@ -98,7 +98,7 @@ Skip the scenario ticket (and record the reason in `desk-state.json` → `runs`)
 - **Queue full:** 4 or more open `ticket` issues, not counting `PRJ` or `lifecycle`. (Overdue nudges still happen.)
 - **Holiday:** Dec 25, Jan 1. The desk is quiet.
 
-Otherwise open **exactly one** scenario ticket. If tonight's lifecycle tickets add up to 60+ minutes, keep the scenario ticket to 45 minutes or less.
+Otherwise open **exactly one** scenario ticket. If today's lifecycle tickets add up to 60+ minutes, keep the scenario ticket to 45 minutes or less.
 
 ## 8. Pick the scenario
 

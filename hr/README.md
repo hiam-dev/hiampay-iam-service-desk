@@ -1,6 +1,6 @@
 # HR System of Record (Workday export)
 
-`employees.csv` is a nightly export from Workday. **It is the source of truth for who works here.** The directory should match it.
+`employees.csv` is a daily export from Workday. **It is the source of truth for who works here.** The directory should match it.
 
 People Ops updates this file when someone is hired, transfers, changes title, goes on leave, or leaves. Every change is a commit starting with `HRIS:`, so `git log -- hr/employees.csv` is your HR change feed. (In the simulation, People Ops is [`ops/workforce.py`](../ops/workforce.py), following [`workforce-plan.md`](workforce-plan.md).)
 
@@ -28,5 +28,5 @@ A rehire keeps their old `employee_id`. A contractor who converts to an employee
 |---|---|
 | [`events.csv`](events.csv) | Every HR change: when it was recorded, when it takes effect, who it affects |
 | [`job-catalog.csv`](job-catalog.csv) | Job architecture: title, department, job family, level, the next step on the ladder, who the role reports to |
-| [`org-chart.md`](org-chart.md) | Generated nightly: who holds each key role, headcount by department, management chain |
+| [`org-chart.md`](org-chart.md) | Generated daily: who holds each key role, headcount by department, management chain |
 | [`workforce-plan.md`](workforce-plan.md) | How the company runs: hiring, attrition, promotions, transfers, leave, and how changes reach IT |

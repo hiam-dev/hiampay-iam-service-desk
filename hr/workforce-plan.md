@@ -1,8 +1,8 @@
 # Workforce Plan: how Hiam Pay runs
 
-Hiam Pay doesn't wait for tickets. Every night at about 12:10 AM ET, before the ticket engine, [`ops/workforce.py`](../ops/workforce.py) moves the company forward one business day. Offers get accepted, people resign, get let go, get promoted, transfer, go on leave and come back, contractors get extended or end, and interns come and go. HR changes first, as one `HRIS:` commit per change to [`employees.csv`](employees.csv), the same way a Workday export would. Whether IT ever hears about a change is decided separately, and most of the time it does.
+Hiam Pay doesn't wait for tickets. Every morning at about 7:45 AM ET, before the ticket engine, [`ops/workforce.py`](../ops/workforce.py) moves the company forward one business day. Offers get accepted, people resign, get let go, get promoted, transfer, go on leave and come back, contractors get extended or end, and interns come and go. HR changes first, as one `HRIS:` commit per change to [`employees.csv`](employees.csv), the same way a Workday export would. Whether IT ever hears about a change is decided separately, and most of the time it does.
 
-These are the rules the engine follows. The rates are realistic for a ~120-person Series B fintech. Randomness is seeded per day, so a night can be re-run and produce the same result. The engine's future plans are sealed in `ops/workforce-state.json`, so the company can still surprise you.
+These are the rules the engine follows. The rates are realistic for a ~120-person Series B fintech. Randomness is seeded per day, so a day can be re-run and produce the same result. The engine's future plans are sealed in `ops/workforce-state.json`, so the company can still surprise you.
 
 ## Headcount plan
 
@@ -67,8 +67,8 @@ Overall, **about 1 in 10 changes never reach IT**. They're still in the HR feed 
 
 ## Workload
 
-- Lifecycle tickets come **in addition to** the nightly scenario ticket: about 8–10 a month, roughly an hour a week on average.
-- **Weekly cap:** 120 minutes of lifecycle tickets per week (Mon–Sun), and at most 2 a night. Anything over the cap waits for the next night, soonest deadline first. P1 terminations and project tickets (re-org, intern cohort) go out regardless.
+- Lifecycle tickets come **in addition to** the daily scenario ticket: about 8–10 a month, roughly an hour a week on average.
+- **Weekly cap:** 120 minutes of lifecycle tickets per week (Mon–Sun), and at most 2 a day. Anything over the cap waits for the next day, soonest deadline first. P1 terminations and project tickets (re-org, intern cohort) go out regardless.
 - Holiday weeks (Dec 21–Jan 1) run at 40% of the normal pace.
 
 ## Files
@@ -78,7 +78,7 @@ Overall, **about 1 in 10 changes never reach IT**. They're still in the HR feed 
 | [`employees.csv`](employees.csv) | The HR export, source of truth |
 | [`events.csv`](events.csv) | Every HR change, recorded and effective dates |
 | [`job-catalog.csv`](job-catalog.csv) | Job architecture: titles, families, levels, career ladders, who each role reports to |
-| [`org-chart.md`](org-chart.md) | Generated nightly: key contacts, headcount by department, management chain |
+| [`org-chart.md`](org-chart.md) | Generated daily: key contacts, headcount by department, management chain |
 | [`../ops/workforce.py`](../ops/workforce.py) | The engine |
 | [`../ops/workforce-state.json`](../ops/workforce-state.json) | Open roles, scheduled changes, and sealed plans (spoilers) |
 

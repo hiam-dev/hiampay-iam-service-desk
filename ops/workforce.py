@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Hiam Pay workforce engine: runs the simulated company's HR lifecycle.
 
-Every night, before the ticket engine, this script moves the company forward one
+Every morning, before the ticket engine, this script moves the company forward one
 business day: offers get accepted, people resign, get fired, get promoted, transfer,
 go on leave and come back, contractors are extended or let go, interns arrive and
 leave. HR (hr/employees.csv) changes first, one `HRIS:` commit per change, exactly
@@ -11,7 +11,7 @@ arrive at all. Rules and rates: hr/workforce-plan.md.
 
 Commands (run from the repo root):
   run      [--date D] [--commit]      advance HR through business date D (default: today ET)
-  due      [--date D]                 JSON: lifecycle tickets to open tonight (weekly cap applied)
+  due      [--date D]                 JSON: lifecycle tickets to open today (weekly cap applied)
   mark     N-0001 [N-...] --issue N   record that a ticket was opened for these notices
   drift    [--date D]                 JSON: changes that never reached IT (for discovery arcs)
   found    N-0001 --issue N           record that a silent change was discovered
