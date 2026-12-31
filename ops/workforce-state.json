@@ -1,7 +1,7 @@
 {
   "_about": "State for ops/workforce.py (rules: hr/workforce-plan.md). 'sealed' fields are base64 JSON: the engine's hidden plans and whether IT ever hears about each change. Spoilers, so don't decode them.",
   "salt_sealed": "ImQ0N2VhOTkyY2EzNDQwN2M4ZmNmZDU3ZDM3MjBjNjRjIg==",
-  "last_run": "2026-12-30",
+  "last_run": "2026-12-31",
   "seq": {
     "event": 20,
     "notice": 7,
@@ -232,6 +232,11 @@
     },
     {
       "date": "2026-12-30",
+      "hr_changes": 0,
+      "open_reqs": 8
+    },
+    {
+      "date": "2026-12-31",
       "hr_changes": 0,
       "open_reqs": 8
     }

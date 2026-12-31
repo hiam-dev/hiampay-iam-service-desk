@@ -43,7 +43,7 @@ Joiner/mover/leaver lifecycle · RBAC and group-based access · Conditional Acce
 A snapshot of the company, refreshed every morning by the workforce engine.
 
 <!-- PULSE:START -->
-**110 active · 1 on leave · 2 starting soon · 8 open roles** · as of Dec 30, 2026
+**110 active · 1 on leave · 2 starting soon · 8 open roles** · as of Dec 31, 2026
 
 | | This month | Since the desk opened (Dec 7, 2026) |
 |---|---|---|
